@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "vKipGEDggGRnAbII7rUo23o4e6DbPP90TzVyAg8RuBI=",
+  "Source": "CoreApiForJenkins",
+  "BasePath": "_content/CoreApiForJenkins",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

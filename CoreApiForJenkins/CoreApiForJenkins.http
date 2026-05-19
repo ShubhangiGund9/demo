@@ -1,0 +1,6 @@
+@CoreApiForJenkins_HostAddress = http://localhost:5197
+
+GET {{CoreApiForJenkins_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
